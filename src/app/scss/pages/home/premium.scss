@@ -32,9 +32,9 @@
     .bz-header[data-surface='light'] { background: rgb(244 248 252 / 96%); color: var(--ink); }
     .bz-logo { display: flex; width: 200px; height: 80px; padding: 0; align-items: center; justify-self: start; }
     .bz-logo img { width: 100%; height: auto; max-height: 84px; object-fit: contain; filter: drop-shadow(0 2px 5px #001934b3); }
-    .bz-header-catalog { display: flex; align-items: center; gap: 32px; min-height: 48px; padding: 10px 20px; border: 1px solid currentColor; border-radius: 8px; font-size: 16px; font-weight: 600; line-height: 1.3; transition: background .2s; }
-    .bz-header-catalog:hover { background: #ffffff22; }
-    .bz-header-catalog span { font-size: 23px; }
+    .bz-header-catalog { display: inline-flex; align-items: center; gap: 9px; min-height: 40px; padding: 8px 15px; border: 1px solid rgb(124 196 255 / 45%); border-radius: 999px; background: rgb(70 156 214 / 12%); color: inherit; font-size: 14px; font-weight: 600; line-height: 1.3; text-decoration: none; transition: background .2s, border-color .2s; }
+    .bz-header-catalog:hover { background: rgb(70 156 214 / 25%); border-color: #7cc4ff; }
+    .bz-header-catalog svg { width: 16px; height: 16px; stroke: currentColor; stroke-width: 1.4; }
     .bz-menu-toggle { display: flex; align-items: center; justify-self: end; gap: 16px; min-height: 48px; border: 0; border-radius: 0; padding: 10px 0 10px 12px; background: transparent; color: inherit; font: inherit; font-size: 15px; font-weight: 600; letter-spacing: .06em; cursor: pointer; text-shadow: 0 1px 8px #00193455; }
     .bz-menu-toggle:hover svg { transform: translateX(3px); }
     .bz-header[data-surface='light'] .bz-menu-toggle { text-shadow: none; }
@@ -248,3 +248,4 @@
         .bz-hero-content, .catalog_product_photo, .catalog_buy { opacity: 1 !important; }
     }
 }
+

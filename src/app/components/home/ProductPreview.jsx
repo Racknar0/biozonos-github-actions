@@ -74,11 +74,12 @@ export default function ProductPreview({ name, image, children }) {
                 </div>
                 <div className={styles.bottomBar}>
                     <a href={buyUrl} target="_blank" rel="noopener noreferrer"
-                        aria-label={'Comprar ' + name}>
-                        Comprar <span aria-hidden="true">↗</span>
+                        aria-label={'Cotizar ' + name}>
+                        Cotizar <span aria-hidden="true">↗</span>
                     </a>
                 </div>
             </dialog>
         </>
     );
 }
+

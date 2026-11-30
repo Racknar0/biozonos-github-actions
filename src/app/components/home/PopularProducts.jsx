@@ -63,8 +63,8 @@ export function ProductCard({ product, eager }) {
             <div className="catalog_product_body">
                 <a href={'https://wa.me/573233642951?text=' + encodeURIComponent('Hola, me interesa ' + name + '. Quisiera más información.')}
                     target="_blank" rel="noopener noreferrer" className="catalog_buy"
-                    aria-label={'Comprar ' + name}>
-                    Comprar
+                    aria-label={'Cotizar ' + name}>
+                    Cotizar
                     <span aria-hidden="true">↗</span>
                 </a>
             </div>
@@ -110,3 +110,4 @@ export function FilterCatalog() {
         </section>
     );
 }
+
