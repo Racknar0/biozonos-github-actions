@@ -4,7 +4,7 @@
 .hero h1 { max-width: 850px; font-size: clamp(42px, 6.5vw, 88px); line-height: .98; letter-spacing: -.05em; text-transform: uppercase; }
 .hero h1 em { font-family: Georgia, serif; text-transform: none; font-weight: 400; }
 .hero p { max-width: 520px; font-size: 18px; line-height: 1.65; color: #d5e8f5; margin: 28px 0; }
-.heroLink { display: inline-block; padding: 15px 25px; background: white; border-radius: 50px; color: #113653; font-weight: 700; text-decoration: none; }
+:global(#biozonos-home) .heroLink { display: inline-block; padding: 15px 25px; background: white; border-radius: 50px; color: #113653; font-weight: 700; text-decoration: none; }
 .catalog { background: #f5f9fc; color: #10283d; padding: 95px max(5vw, 22px) 120px; scroll-margin-top: 30px; }
 .heading { max-width: 1450px; margin: 0 auto 50px; display: flex; justify-content: space-between; align-items: end; gap: 30px; }
 .heading h2 { max-width: 750px; font-size: clamp(32px,4vw,56px); letter-spacing: -.04em; line-height: 1.05; }
